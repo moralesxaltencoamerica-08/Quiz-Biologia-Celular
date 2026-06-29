@@ -1,0 +1,37 @@
+[
+  {
+    "pregunta": "¿Cuáles de los siguientes orgánulos tienen membrana doble?",
+    "opciones": ["Mitocondria", "Cloroplasto", "Ribosoma", "Vacuola"],
+    "correctas": [0, 1]
+  },
+  {
+    "pregunta": "¿Cuáles son funciones del Aparato de Golgi?",
+    "opciones": ["Empaquetar proteínas", "Digestión celular", "Fotosíntesis", "Síntesis de lípidos"],
+    "correctas": [0, 3]
+  },
+  {
+    "pregunta": "¿Cuál es la unidad básica de la vida?",
+    "opciones": ["Célula", "Tejido", "Órgano", "Sistema"],
+    "correctas": [0]
+  },
+  {
+    "pregunta": "¿Dónde se encuentra el ADN en la célula eucariota?",
+    "opciones": ["Núcleo", "Mitocondria", "Ribosoma", "Retículo endoplásmico"],
+    "correctas": [0, 1]
+  },
+  {
+    "pregunta": "¿Cuáles de las siguientes funciones corresponden a la membrana celular?",
+    "opciones": ["Controla la entrada y salida de sustancias", "Protege y delimita la célula", "Produce energía", "Almacena información genética"],
+    "correctas": [0, 1]
+  },
+  {
+    "pregunta": "¿Qué características tiene el núcleo celular?",
+    "opciones": ["Contiene el ADN", "Está rodeado por una membrana", "Realiza la fotosíntesis", "Digiere desechos celulares"],
+    "correctas": [0, 1]
+  },
+  {
+    "pregunta": "¿Cuáles son características de la mitocondria?",
+    "opciones": ["Produce energía (ATP)", "Se conoce como la central energética de la célula", "Tiene forma de saco con agua", "Realiza la fotosíntesis"],
+    "correctas": [0, 1]
+  }
+]
